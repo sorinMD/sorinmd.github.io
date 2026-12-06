@@ -19,14 +19,13 @@ Previously, I was Lead Research Scientist at [Five AI](https://five.ai/) / [Bosc
 Before industry, I completed a PhD in the [ILCC] at the [School of Informatics], [University of Edinburgh], supervised by [Alex Lascarides] and [Subramanian Ramamoorthy].
 
 ### Interests
-- *Generative AI*: Agentic systems, Retrieval-Augmented Generation, LLM applications
-- *Machine Learning*: (Multi-agent) Reinforcement Learning, Imitation Learning, Deep Learning, Bayesian Methods
-- Prediction, Planning and Decision Making; Computer Vision
-- Multi-agent Systems and Game Theory
-- Applications in MedTech regulatory compliance and Autonomous Driving
+- Agentic LLMs and retrieval
+- Deep learning, reinforcement learning, and Bayesian methods
+- Multi-agent systems, planning, and decision making, including Monte Carlo methods
+- Bringing state-of-the-art models into challenging real-world settings, such as MedTech regulation and autonomous driving
 
 ### Education
-- PhD Informatics. Low-resource learning in complex games, [School of Informatics], [University of Edinburgh],  2018
+- PhD Informatics. Low-resource learning in complex games, [School of Informatics], [University of Edinburgh], 2019
 - BSc (Hons) Robotics with Artificial Intelligence, [University of Bradford], 2013 (1st class);
 
 ### Awards
